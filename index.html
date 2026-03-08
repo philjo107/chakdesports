@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chak De Sports | Best Sports Goods Shop in Whitefield & Kundalahalli</title>
+    <meta name="description" content="Chak De Sports: Best sports store in Kundalahalli & Whitefield. Premium cricket equipment, badminton rackets, gym gear, and more near ITPL Bengaluru.">
+    <meta name="keywords" content="Sports shop in Whitefield, Best sports store in Kundalahalli, Sports goods shop near ITPL, Cricket equipment Whitefield, Badminton rackets Whitefield Bangalore">
+    
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-black text-white font-['Inter'] selection:bg-red-600 selection:text-white">
+
+    <!-- Header -->
+    <header id="navbar" class="fixed top-0 w-full z-50 transition-all duration-300 border-b border-transparent">
+        <div class="container mx-auto px-4 py-3 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2 group">
+                <img src="https://r2-bucket.flowith.net/f/32bd390565ee4387/chak_de_sports_logo_design_index_1%402048x2048.jpeg" alt="Chak De Sports Logo" class="h-12 w-12 rounded-full border-2 border-red-600 transition-transform group-hover:scale-110">
+                <span class="font-['Montserrat'] font-800 text-xl tracking-tighter uppercase italic">Chak De <span class="text-red-600">Sports</span></span>
+            </a>
+
+            <nav class="hidden lg:flex items-center gap-8 font-medium text-sm uppercase tracking-widest">
+                <a href="#home" class="hover:text-red-600 transition-colors">Home</a>
+                <a href="#about" class="hover:text-red-600 transition-colors">About</a>
+                <a href="#products" class="hover:text-red-600 transition-colors">Products</a>
+                <a href="#reviews" class="hover:text-red-600 transition-colors">Reviews</a>
+                <a href="#contact" class="hover:text-red-600 transition-colors">Contact</a>
+            </nav>
+
+            <div class="hidden lg:flex items-center gap-4">
+                <a href="tel:+919902972526" class="flex items-center gap-2 bg-white text-black px-5 py-2 rounded-full font-bold hover:bg-red-600 hover:text-white transition-all duration-300">
+                    <i data-lucide="phone" class="w-4 h-4"></i> Call Now
+                </a>
+                <a href="https://www.google.com/maps/dir//Chak+De+Sports,+1st+%26+2nd+Floor,+39%2F2,+ITPL+Main+Rd,+Kundalahalli+Gate,+Bengaluru" target="_blank" class="bg-red-600 text-white px-5 py-2 rounded-full font-bold hover:bg-red-700 transition-all duration-300">
+                    Directions
+                </a>
+            </div>
+
+            <!-- Mobile Toggle -->
+            <button class="lg:hidden text-white" id="menu-toggle">
+                <i data-lucide="menu" class="w-8 h-8"></i>
+            </button>
+        </div>
+        
+        <!-- Mobile Menu Overlay -->
+        <div id="mobile-menu" class="fixed inset-0 bg-black/95 z-50 translate-x-full transition-transform duration-500 lg:hidden flex flex-col items-center justify-center gap-8">
+            <button class="absolute top-6 right-6 text-white" id="menu-close">
+                <i data-lucide="x" class="w-10 h-10"></i>
+            </button>
+            <nav class="flex flex-col items-center gap-6 text-2xl font-bold uppercase italic">
+                <a href="#home" class="mobile-link">Home</a>
+                <a href="#about" class="mobile-link">About</a>
+                <a href="#products" class="mobile-link">Products</a>
+                <a href="#reviews" class="mobile-link">Reviews</a>
+                <a href="#contact" class="mobile-link">Contact</a>
+            </nav>
+            <div class="flex flex-col gap-4 mt-8">
+                <a href="tel:+919902972526" class="flex items-center justify-center gap-2 bg-red-600 px-10 py-4 rounded-full font-bold">
+                    <i data-lucide="phone"></i> Call Now
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 bg-black/60 z-10"></div>
+        <img src="https://r2-bucket.flowith.net/f/6f1d08212211347e/sports_equipment_montage_hero_index_2%402752x1536.jpeg" alt="Sports Equipment Montage" class="absolute inset-0 w-full h-full object-cover">
+        
+        <div class="relative z-20 container mx-auto px-4 text-center">
+            <h1 class="font-['Montserrat'] font-800 text-4xl md:text-6xl lg:text-8xl uppercase italic leading-tight mb-6 reveal">
+                Best Sports Goods Shop in <br><span class="text-red-600">Whitefield & Kundalahalli</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-300 max-w-2xl mx-auto mb-10 reveal-delay">
+                Your one-stop destination for premium equipment, apparel, and accessories. Elevate your game with world-class gear.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 reveal-delay-2">
+                <a href="tel:+919902972526" class="w-full sm:w-auto px-10 py-4 bg-red-600 hover:bg-white hover:text-black text-white font-bold rounded-full transition-all duration-300 transform hover:-translate-y-1">
+                    Call Now
+                </a>
+                <a href="#contact" class="w-full sm:w-auto px-10 py-4 border-2 border-white hover:bg-white hover:text-black text-white font-bold rounded-full transition-all duration-300 transform hover:-translate-y-1">
+                    Visit Store
+                </a>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 z-20 animate-bounce">
+            <i data-lucide="chevron-down" class="text-white w-8 h-8"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-zinc-950">
+        <div class="container mx-auto px-4">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="reveal-left">
+                    <span class="text-red-600 font-bold uppercase tracking-widest mb-4 block">Since 2018</span>
+                    <h2 class="text-4xl md:text-5xl font-['Montserrat'] font-800 uppercase italic mb-8">About Chak De Sports</h2>
+                    <p class="text-gray-400 text-lg mb-6 leading-relaxed">
+                        Chak De Sports is dedicated to serving the vibrant sports community in the <span class="text-white font-bold">Whitefield and ITPL area</span>. As a local landmark, we bridge the gap between professional-grade gear and neighborhood accessibility.
+                    </p>
+                    <p class="text-gray-400 text-lg mb-8 leading-relaxed">
+                        Our mission is simple: <span class="text-red-600 italic">"Providing quality sports equipment to the local community."</span> Whether you are a corporate professional at ITPL or a budding local talent, we ensure you have access to the finest gear across two massive floors of retail space.
+                    </p>
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="border-l-4 border-red-600 pl-4">
+                            <h4 class="text-3xl font-bold">100+</h4>
+                            <p class="text-sm text-gray-500 uppercase tracking-tighter">Premium Brands</p>
+                        </div>
+                        <div class="border-l-4 border-red-600 pl-4">
+                            <h4 class="text-3xl font-bold">2 Floors</h4>
+                            <p class="text-sm text-gray-500 uppercase tracking-tighter">Shopping Space</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative reveal-right">
+                    <div class="aspect-square bg-zinc-900 rounded-2xl overflow-hidden border border-zinc-800">
+                        <!-- AI Placeholder for store interior -->
+                        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&q=80&w=1000" alt="Store Interior" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700">
+                    </div>
+                    <div class="absolute -bottom-6 -left-6 bg-red-600 p-8 rounded-xl hidden md:block">
+                        <p class="text-2xl font-bold">Open Daily</p>
+                        <p class="opacity-80">9:00 AM - 9:00 PM</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-24 bg-black">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-['Montserrat'] font-800 uppercase italic mb-4">Our Products</h2>
+                <div class="h-1 w-24 bg-red-600 mx-auto"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+                <!-- Cricket -->
+                <div class="product-card group relative overflow-hidden rounded-2xl bg-zinc-900 border border-zinc-800">
+                    <img src="https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&q=80&w=600" alt="Cricket" class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110 opacity-70">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Cricket Equipment</h3>
+                        <p class="text-gray-400 text-sm">Professional bats, pads, gloves, and leather balls for all levels.</p>
+                    </div>
+                </div>
+                <!-- Football -->
+                <div class="product-card group relative overflow-hidden rounded-2xl bg-zinc-900 border border-zinc-800">
+                    <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&q=80&w=600" alt="Football" class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110 opacity-70">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Football Gear</h3>
+                        <p class="text-gray-400 text-sm">Durable boots, jerseys, shin guards, and training footballs.</p>
+                    </div>
+                </div>
+                <!-- Badminton -->
+                <div class="product-card group relative overflow-hidden rounded-2xl bg-zinc-900 border border-zinc-800">
+                    <img src="https://images.unsplash.com/photo-1626224580194-ff9601f6ba9b?auto=format&fit=crop&q=80&w=600" alt="Badminton" class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110 opacity-70">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Badminton Rackets</h3>
+                        <p class="text-gray-400 text-sm">Lightweight rackets and high-performance shuttles (Yonex, Li-Ning).</p>
+                    </div>
+                </div>
+                <!-- Gym -->
+                <div class="product-card group relative overflow-hidden rounded-2xl bg-zinc-900 border border-zinc-800">
+                    <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&q=80&w=600" alt="Gym" class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110 opacity-70">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Gym & Fitness</h3>
+                        <p class="text-gray-400 text-sm">Dumbbells, resistance bands, yoga mats, and home workout kits.</p>
+                    </div>
+                </div>
+                <!-- Outdoor -->
+                <div class="product-card group relative overflow-hidden rounded-2xl bg-zinc-900 border border-zinc-800">
+                    <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&q=80&w=600" alt="Outdoor" class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110 opacity-70">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Outdoor Sports</h3>
+                        <p class="text-gray-400 text-sm">Equipment for basketball, volleyball, skating, and swimming.</p>
+                    </div>
+                </div>
+                <!-- Apparel -->
+                <div class="product-card group relative overflow-hidden rounded-2xl bg-zinc-900 border border-zinc-800">
+                    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&q=80&w=600" alt="Apparel" class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110 opacity-70">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Sports Apparel</h3>
+                        <p class="text-gray-400 text-sm">Breathable jerseys, tracksuits, and moisture-wicking activewear.</p>
+                    </div>
+                </div>
+                <!-- Accessories -->
+                <div class="product-card group relative overflow-hidden rounded-2xl bg-zinc-900 border border-zinc-800">
+                    <img src="https://images.unsplash.com/photo-1594824464567-919020382bfa?auto=format&fit=crop&q=80&w=600" alt="Accessories" class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110 opacity-70">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Accessories</h3>
+                        <p class="text-gray-400 text-sm">Sports bags, wristbands, specialized socks, and water bottles.</p>
+                    </div>
+                </div>
+                <!-- View More CTA -->
+                <div class="group relative overflow-hidden rounded-2xl bg-red-600 border border-red-500 flex flex-col items-center justify-center p-8 text-center cursor-pointer transition-all hover:bg-white hover:text-red-600">
+                    <i data-lucide="plus-circle" class="w-12 h-12 mb-4"></i>
+                    <h3 class="text-xl font-bold">Explore More</h3>
+                    <p class="mt-2 text-sm opacity-80">Visit our 2-floor store for 1000+ items</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof -->
+    <section id="reviews" class="py-24 bg-zinc-950">
+        <div class="container mx-auto px-4 text-center">
+            <div class="mb-16">
+                <h2 class="text-4xl md:text-5xl font-['Montserrat'] font-800 uppercase italic mb-4">What Our Customers Say</h2>
+                <div class="flex items-center justify-center gap-2 mb-2">
+                    <span class="text-3xl font-bold">4.4</span>
+                    <div class="flex text-yellow-500">
+                        <i data-lucide="star" class="fill-current w-6 h-6"></i>
+                        <i data-lucide="star" class="fill-current w-6 h-6"></i>
+                        <i data-lucide="star" class="fill-current w-6 h-6"></i>
+                        <i data-lucide="star" class="fill-current w-6 h-6"></i>
+                        <i data-lucide="star-half" class="fill-current w-6 h-6"></i>
+                    </div>
+                </div>
+                <p class="text-gray-400">Based on 3000+ Verified Reviews</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 text-left">
+                <!-- Testimonial 1 -->
+                <div class="bg-zinc-900 p-8 rounded-2xl border border-zinc-800 hover:border-red-600 transition-all">
+                    <div class="flex gap-1 text-yellow-500 mb-4">
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                    </div>
+                    <p class="text-gray-300 italic mb-6">"Best place in Whitefield for cricket gear. Huge collection and very helpful staff!"</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-full bg-red-600 flex items-center justify-center font-bold">RK</div>
+                        <span class="font-bold">Rajesh K.</span>
+                    </div>
+                </div>
+                <!-- Testimonial 2 -->
+                <div class="bg-zinc-900 p-8 rounded-2xl border border-zinc-800 hover:border-red-600 transition-all">
+                    <div class="flex gap-1 text-yellow-500 mb-4">
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                    </div>
+                    <p class="text-gray-300 italic mb-6">"Found a great range of Yonex rackets here. Pricing is very competitive for the Kundalahalli area."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-full bg-red-600 flex items-center justify-center font-bold">PS</div>
+                        <span class="font-bold">Priya S.</span>
+                    </div>
+                </div>
+                <!-- Testimonial 3 -->
+                <div class="bg-zinc-900 p-8 rounded-2xl border border-zinc-800 hover:border-red-600 transition-all">
+                    <div class="flex gap-1 text-yellow-500 mb-4">
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                    </div>
+                    <p class="text-gray-300 italic mb-6">"Excellent gym equipment. They even delivered it to my home in Brookefield the same day!"</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-full bg-red-600 flex items-center justify-center font-bold">AV</div>
+                        <span class="font-bold">Amit V.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Map -->
+    <section id="contact" class="py-24 bg-black">
+        <div class="container mx-auto px-4">
+            <div class="grid lg:grid-cols-2 gap-16">
+                <div>
+                    <h2 class="text-4xl md:text-5xl font-['Montserrat'] font-800 uppercase italic mb-8">Visit Us</h2>
+                    <div class="space-y-6">
+                        <div class="flex gap-4">
+                            <div class="bg-red-600/10 p-3 rounded-lg">
+                                <i data-lucide="map-pin" class="text-red-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-xl">Address</h4>
+                                <p class="text-gray-400">1st & 2nd Floor, 39/2, ITPL Main Rd, Kundalahalli Gate, Bengaluru, 560037</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="bg-red-600/10 p-3 rounded-lg">
+                                <i data-lucide="phone" class="text-red-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-xl">Phone / WhatsApp</h4>
+                                <a href="tel:+919902972526" class="text-gray-400 hover:text-white transition-colors">+91 99029 72526</a>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="bg-red-600/10 p-3 rounded-lg">
+                                <i data-lucide="clock" class="text-red-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-xl">Timings</h4>
+                                <p class="text-gray-400">Open Daily: 9:00 AM – 9:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQs -->
+                    <div class="mt-12">
+                        <h3 class="text-2xl font-bold mb-6">Frequently Asked Questions</h3>
+                        <div class="space-y-4">
+                            <details class="bg-zinc-900 rounded-xl p-4 cursor-pointer group">
+                                <summary class="font-bold flex items-center justify-between list-none">
+                                    Do you offer home delivery?
+                                    <i data-lucide="plus" class="group-open:rotate-45 transition-transform"></i>
+                                </summary>
+                                <p class="mt-4 text-gray-400">Yes, we provide delivery services to Whitefield, Kundalahalli, and surrounding areas.</p>
+                            </details>
+                            <details class="bg-zinc-900 rounded-xl p-4 cursor-pointer group">
+                                <summary class="font-bold flex items-center justify-between list-none">
+                                    Do you provide badminton racket restringing?
+                                    <i data-lucide="plus" class="group-open:rotate-45 transition-transform"></i>
+                                </summary>
+                                <p class="mt-4
+p class="mt-4 text-gray-400">Yes, we offer professional restringing services in-store with premium gut strings.</p>
+                            </details>
+                            <details class="bg-zinc-900 rounded-xl p-4 cursor-pointer group">
+                                <summary class="font-bold flex items-center justify-between list-none">
+                                    Is there parking available?
+                                    <i data-lucide="plus" class="group-open:rotate-45 transition-transform"></i>
+                                </summary>
+                                <p class="mt-4 text-gray-400">Yes, we have dedicated parking for customers visiting our store.</p>
+                            </details>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="h-[400px] lg:h-auto min-h-[500px] rounded-2xl overflow-hidden border border-zinc-800 grayscale contrast-125 hover:grayscale-0 transition-all duration-700">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.1257467727184!2d77.712613!3d12.9631692!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae13ad87189993%3A0x6a94a60f64c1c91!2sChak%20De%20Sports!5e0!3m2!1sen!2sin!4v1709825400000!5m2!1sen!2sin" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-zinc-950 pt-16 pb-8 border-t border-zinc-900">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-2">
+                    <a href="#" class="flex items-center gap-2 mb-6">
+                        <img src="https://r2-bucket.flowith.net/f/32bd390565ee4387/chak_de_sports_logo_design_index_1%402048x2048.jpeg" alt="Logo" class="h-10 w-10 rounded-full">
+                        <span class="font-['Montserrat'] font-800 text-xl tracking-tighter uppercase italic">Chak De <span class="text-red-600">Sports</span></span>
+                    </a>
+                    <p class="text-gray-500 max-w-sm mb-6">
+                        Bengaluru's premier destination for high-quality sports gear. Serving Whitefield, ITPL, and Kundalahalli with passion since 2018.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-zinc-900 flex items-center justify-center hover:bg-red-600 transition-colors"><i data-lucide="facebook" class="w-5 h-5"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-zinc-900 flex items-center justify-center hover:bg-red-600 transition-colors"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+                        <a href="https://wa.me/919902972526" class="w-10 h-10 rounded-full bg-zinc-900 flex items-center justify-center hover:bg-green-600 transition-colors"><i data-lucide="message-circle" class="w-5 h-5"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-bold uppercase tracking-widest mb-6">Quick Links</h4>
+                    <ul class="space-y-4 text-gray-500">
+                        <li><a href="#home" class="hover:text-red-600">Home</a></li>
+                        <li><a href="#about" class="hover:text-red-600">About Us</a></li>
+                        <li><a href="#products" class="hover:text-red-600">Our Products</a></li>
+                        <li><a href="#reviews" class="hover:text-red-600">Reviews</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold uppercase tracking-widest mb-6">Contact Info</h4>
+                    <ul class="space-y-4 text-gray-500 text-sm">
+                        <li class="flex items-start gap-3"><i data-lucide="map-pin" class="w-4 h-4 text-red-600 mt-1"></i> Kundalahalli Gate, ITPL Main Rd, Bengaluru</li>
+                        <li class="flex items-center gap-3"><i data-lucide="phone" class="w-4 h-4 text-red-600"></i> +91 99029 72526</li>
+                        <li class="flex items-center gap-3"><i data-lucide="mail" class="w-4 h-4 text-red-600"></i> contact@chakdesports.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-zinc-900 pt-8 text-center text-xs text-zinc-600 uppercase tracking-[0.2em]">
+                <p>&copy; 2024 Chak De Sports. All Rights Reserved. | Optimized for Sports shop in Whitefield & Kundalahalli</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Fixed WhatsApp Floating Button -->
+    <a href="https://wa.me/919902972526" class="fixed bottom-6 right-6 z-40 bg-green-500 text-white p-4 rounded-full shadow-2xl hover:scale-110 transition-transform flex items-center justify-center">
+        <i data-lucide="message-circle" class="w-6 h-6"></i>
+    </a>
+
+    <script src="script.js" type="module"></script>
+</body>
+</html>
+
